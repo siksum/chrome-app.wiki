@@ -1,1 +1,6 @@
-Welcome to the chrome-app wiki!
+공부한 내용에 대해 정리한 문서입니다.
+
+|No|Subject|Content|
+|:---:|:---:|:---|
+|1|[Javascript Basic](https://github.com/siksum/chrome-app/wiki/1.-Javascript-Basic)|[1.1 console.log](https://github.com/siksum/chrome-app/wiki/1.-Javascript-Basic#consolelog) <br> [1.2 Variable](https://github.com/siksum/chrome-app/wiki/1.-Javascript-Basic#variable) <br> [1.3 Data Type](https://github.com/siksum/chrome-app/wiki/1.-Javascript-Basic#data-type) <br> [1.4 Array](https://github.com/siksum/chrome-app/wiki/1.-Javascript-Basic#array) <br> [1.5 Object](https://github.com/siksum/chrome-app/wiki/1.-Javascript-Basic#object) <br> [1.6 Function](https://github.com/siksum/chrome-app/wiki/1.-Javascript-Basic#function) <br> [1.7 Conditions](https://github.com/siksum/chrome-app/wiki/1.-Javascript-Basic#conditions)|
+|2|[Javascript On The Browser](https://github.com/siksum/chrome-app/wiki/2.-Javascript-On-The-Browser)|[2.1 The Document Object](https://github.com/siksum/chrome-app/wiki/2.-Javascript-On-The-Browser#the-document-object) <br> [2.2 HTML in Javascript](https://github.com/siksum/chrome-app/wiki/2.-Javascript-On-The-Browser#html-in-javascript) <br> [2.3 Searching For Elements](https://github.com/siksum/chrome-app/wiki/2.-Javascript-On-The-Browser#searching-for-elements) <br> [2.4 Events](https://github.com/siksum/chrome-app/wiki/2.-Javascript-On-The-Browser#events) <br> [2.5 CSS in Javascript](https://github.com/siksum/chrome-app/wiki/2.-Javascript-On-The-Browser#css-in-javascript)|
